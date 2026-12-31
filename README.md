@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> This project has been archived and is no longer actively maintained.
+> The source code is preserved for historical and educational purposes.
+
 # File Organizer
 
 A simple Python Script to organize files
